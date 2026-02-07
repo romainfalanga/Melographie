@@ -22,7 +22,7 @@ app.get('/', (c) => {
               <a href="#concept" class="text-gray-700 hover:text-[#FF8C42] transition">Le Concept</a>
               <a href="#pour-qui" class="text-gray-700 hover:text-[#FF8C42] transition">Pour Qui ?</a>
               <a href="#comment" class="text-gray-700 hover:text-[#FF8C42] transition">Comment ?</a>
-              <a href="#pourquoi" class="text-gray-700 hover:text-[#FF8C42] transition">Pourquoi ?</a>
+              <a href="#pourquoi" class="text-gray-700 hover:text-[#FF8C42] transition">L'esprit</a>
               <a href="#animateur" class="text-gray-700 hover:text-[#FF8C42] transition">L'Animateur</a>
               <a href="#contact" class="btn-primary text-white px-6 py-2 rounded-full font-semibold">Contact</a>
             </div>
@@ -44,7 +44,7 @@ app.get('/', (c) => {
             <a href="#concept" class="block py-2 text-gray-700 hover:text-[#FF8C42] transition border-b border-gray-100">🎨 Le Concept</a>
             <a href="#pour-qui" class="block py-2 text-gray-700 hover:text-[#FF8C42] transition border-b border-gray-100">👥 Pour Qui ?</a>
             <a href="#comment" class="block py-2 text-gray-700 hover:text-[#FF8C42] transition border-b border-gray-100">🔄 Comment ?</a>
-            <a href="#pourquoi" class="block py-2 text-gray-700 hover:text-[#FF8C42] transition border-b border-gray-100">💡 Pourquoi ?</a>
+            <a href="#pourquoi" class="block py-2 text-gray-700 hover:text-[#FF8C42] transition border-b border-gray-100">🧡 L'esprit</a>
             <a href="#animateur" class="block py-2 text-gray-700 hover:text-[#FF8C42] transition border-b border-gray-100">👨‍🎤 L'Animateur</a>
             <a href="#contact" class="block mt-4 text-center btn-primary text-white px-6 py-3 rounded-full font-semibold">📧 Contact</a>
           </div>
@@ -337,7 +337,7 @@ app.get('/', (c) => {
               <div class="text-6xl mb-4">🔁</div>
               <h3 class="text-3xl font-bold mb-4 text-[#FF8C42]">LA BOUCLE EST BOUCLÉE</h3>
               <p class="text-lg text-gray-700 mb-4">
-                Ta musique rejoint la playlist générale. À la prochaine session, quelqu'un d'autre écrira en l'écoutant.
+                <span class="font-semibold">Ta musique rejoint immédiatement la playlist générale.</span> Elle est maintenant disponible pour tous et inspirera les prochaines créations.
               </p>
               <div class="bg-white p-6 rounded-xl inline-block">
                 <p class="text-xl font-semibold text-gray-800">
@@ -501,15 +501,6 @@ app.get('/', (c) => {
               <p class="text-xl text-gray-700">
                 <i class="fas fa-lightbulb text-yellow-500 mr-2"></i>
                 Tes réflexions qui deviennent <span class="font-bold">tangibles</span>
-              </p>
-            </div>
-            <div class="mt-8 inline-block bg-gradient-to-r from-orange-100 to-yellow-100 px-8 py-4 rounded-2xl">
-              <p class="text-2xl font-bold text-gray-800">
-                MÉLOGRAPHIE =<br/>
-                <span class="text-purple-600">Comprendre qui je suis</span> +<br/>
-                <span class="text-[#FF8C42]">Énergie créative</span> +
-                <span class="text-[#4A90E2]"> Connexion sociale</span> +<br/>
-                <span class="text-green-600"> Compréhension mutuelle</span>
               </p>
             </div>
           </div>
