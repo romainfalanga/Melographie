@@ -326,9 +326,9 @@ app.get('/', (c) => {
             L'esprit Mélographie
           </h2>
 
-          <div class="grid md:grid-cols-3 gap-8 mb-12">
+          <div class="grid md:grid-cols-2 gap-8 mb-12 max-w-5xl mx-auto">
             {/* On s'entraide */}
-            <div class="bg-white p-8 rounded-2xl shadow-lg card-hover text-center">
+            <div class="bg-white p-10 rounded-2xl shadow-lg card-hover text-center">
               <div class="text-6xl mb-4">🧡</div>
               <h3 class="text-2xl font-bold mb-4 text-[#FF8C42]">ON S'ENTRAIDE</h3>
               <p class="text-gray-700 text-sm mb-3">
@@ -344,7 +344,7 @@ app.get('/', (c) => {
             </div>
 
             {/* On se comprend */}
-            <div class="bg-white p-8 rounded-2xl shadow-lg card-hover text-center">
+            <div class="bg-white p-10 rounded-2xl shadow-lg card-hover text-center">
               <div class="text-6xl mb-4">🔍</div>
               <h3 class="text-2xl font-bold mb-4 text-[#4A90E2]">ON SE COMPREND</h3>
               <h4 class="text-base font-bold text-gray-800 mb-2">Toi et les autres</h4>
@@ -360,22 +360,6 @@ app.get('/', (c) => {
               </div>
               <p class="text-gray-700 font-semibold">
                 Ce qui était invisible devient audible.
-              </p>
-            </div>
-
-            {/* On crée ensemble */}
-            <div class="bg-white p-8 rounded-2xl shadow-lg card-hover text-center">
-              <div class="text-6xl mb-4">🎨</div>
-              <h3 class="text-2xl font-bold mb-4 text-purple-600">ON CRÉE ENSEMBLE</h3>
-              <p class="text-gray-700 text-sm mb-3">
-                <span class="font-semibold">Ta voix compte :</span> Ton histoire, ta vision du monde, tes réflexions ont de la valeur. L'IA est l'orchestre, toi tu es l'auteur.
-              </p>
-              <div class="text-left text-sm space-y-2 mb-3">
-                <p class="text-gray-700"><span class="font-semibold">• Qualité professionnelle :</span> Des vraies musiques, pas des brouillons. Tu peux les garder, les partager, en être fier.</p>
-                <p class="text-gray-700"><span class="font-semibold">• Aucune limite :</span> Tous les styles musicaux sont possibles. Rock, rap, jazz, électro... C'est toi qui choisis.</p>
-              </div>
-              <p class="text-gray-700 font-semibold">
-                Ce que tu crées ici, c'est du vrai art.
               </p>
             </div>
           </div>
