@@ -6,8 +6,8 @@ export const renderer = jsxRenderer(({ children }) => {
       <head>
         <meta charset="UTF-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-        <title>Mélographie - Écris ta musique, partage ton histoire</title>
-        <meta name="description" content="Ateliers de création musicale assistée par IA pour les personnes en situation de handicap psychique dans les GEMs. Transforme ton vécu en musique professionnelle." />
+        <title>Mélographie - Écris ta musique, explore ton monde intérieur</title>
+        <meta name="description" content="Ateliers de création musicale assistée par IA pour les personnes en situation de handicap psychique dans les GEMs. Transforme ton vécu, tes réflexions, ta vision du monde en musique. Comprends-toi mieux en entendant tes propres pensées." />
         
         {/* Tailwind CSS */}
         <script src="https://cdn.tailwindcss.com"></script>

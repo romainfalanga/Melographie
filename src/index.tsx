@@ -41,13 +41,13 @@ app.get('/', (c) => {
             MÉLOGRAPHIE
           </h1>
           <p class="text-2xl md:text-3xl font-semibold mb-4 text-shadow">
-            Écris ta musique, partage ton histoire
+            Écris ta musique, explore ton monde intérieur
           </p>
           <p class="text-lg md:text-xl mb-8 max-w-3xl mx-auto opacity-95">
             Des ateliers de création musicale assistée par IA pour les personnes en situation de handicap psychique dans les GEMs
           </p>
           <p class="text-lg md:text-xl mb-12 max-w-2xl mx-auto font-light">
-            Transforme ton vécu en musique professionnelle, sans avoir besoin de compétences techniques.<br/>
+            Transforme ton vécu, tes réflexions, ta vision du monde en musique professionnelle. Entends tes propres pensées et comprends-toi mieux.<br/>
             <span class="font-semibold">L'IA est l'orchestre, toi tu es l'auteur.</span>
           </p>
           <div class="flex flex-col sm:flex-row gap-4 justify-center">
@@ -70,7 +70,8 @@ app.get('/', (c) => {
           
           <div class="text-center mb-12">
             <p class="text-xl md:text-2xl text-gray-700 max-w-4xl mx-auto leading-relaxed">
-              Mélographie, c'est un atelier de création musicale où tu exprimes ton vécu à travers des <span class="font-semibold text-[#FF8C42]">chansons personnalisées</span>, avec l'aide de l'intelligence artificielle.
+              Mélographie, c'est un atelier de création musicale où tu exprimes <span class="font-semibold text-[#FF8C42]">ton vécu, ta manière de voir le monde, tes réflexions</span> à travers des chansons personnalisées, avec l'aide de l'intelligence artificielle.<br/><br/>
+              <span class="text-lg">Un outil pour <span class="font-semibold">transmettre</span> ce que tu ressens, mais aussi pour <span class="font-semibold">t'entendre toi-même</span> et <span class="font-semibold">te comprendre mieux</span>.</span>
             </p>
           </div>
 
@@ -227,7 +228,7 @@ app.get('/', (c) => {
                   <li class="flex items-start">
                     <i class="fas fa-comments text-[#FF8C42] mr-3 mt-1"></i>
                     <div>
-                      <span class="font-bold">ON PARLE :</span> Tu partages ton vécu, ta façon de voir le monde. Brainstorming permanent, entraide collective.
+                      <span class="font-bold">ON PARLE :</span> Tu partages ton vécu, ta façon de voir le monde, tes réflexions. Tu explores comment tu perçois les choses, ce que tu ressens face au monde qui t'entoure. Brainstorming permanent, entraide collective.
                     </div>
                   </li>
                   <li class="flex items-start">
@@ -368,12 +369,17 @@ app.get('/', (c) => {
             <div class="bg-white p-8 rounded-2xl shadow-lg card-hover text-center">
               <div class="text-6xl mb-4">🔍</div>
               <h3 class="text-2xl font-bold mb-4 text-[#4A90E2]">ON SE COMPREND</h3>
+              <h4 class="text-base font-bold text-gray-800 mb-2">Toi et les autres</h4>
               <p class="text-gray-700 text-sm mb-3">
                 <span class="font-semibold">Le problème :</span> Quand tu es schizo-affectif, tu as ta propre "grille de lecture" du monde. Parfois, tu es dans ta bulle, difficile à comprendre. Ça crée de la solitude.
               </p>
               <p class="text-gray-700 text-sm mb-3">
-                <span class="font-semibold text-[#4A90E2]">La solution :</span> En extériorisant ton vécu à travers la musique, tu donnes accès aux autres à ta grille de lecture.
+                <span class="font-semibold text-[#4A90E2]">La solution Mélographie :</span>
               </p>
+              <div class="text-left text-sm space-y-2 mb-3">
+                <p class="text-gray-700"><span class="font-semibold">1. TU te comprends mieux :</span> En entendant tes propres réflexions mises en musique, tu découvres ta grille de lecture sous un nouveau jour. Ce qui était confus devient clair.</p>
+                <p class="text-gray-700"><span class="font-semibold">2. Les autres te comprennent :</span> En extériorisant ton vécu, tu donnes accès aux autres à ta manière de voir le monde.</p>
+              </div>
               <p class="text-gray-700 font-semibold">
                 Ce qui était invisible devient audible.
               </p>
@@ -423,6 +429,13 @@ app.get('/', (c) => {
                   <p class="text-gray-600 text-sm">Tu pourras annoter tes paroles en ligne, expliquer ce que tu as voulu dire, ligne par ligne</p>
                 </div>
               </div>
+              <div class="flex items-start">
+                <div class="bg-yellow-500 text-white rounded-full w-8 h-8 flex items-center justify-center flex-shrink-0 mt-1">✓</div>
+                <div class="ml-4">
+                  <p class="font-bold text-gray-800 mb-1">S'entendre soi-même</p>
+                  <p class="text-gray-600 text-sm">Tes pensées deviennent audibles. En écoutant ta musique, tu comprends mieux ta propre façon de voir le monde</p>
+                </div>
+              </div>
             </div>
           </div>
 
@@ -432,22 +445,27 @@ app.get('/', (c) => {
             <div class="space-y-4 max-w-2xl mx-auto">
               <p class="text-xl text-gray-700">
                 <i class="fas fa-music text-[#FF8C42] mr-2"></i>
-                Des musiques qui racontent <span class="font-bold">NOS</span> histoires
+                Des musiques qui racontent <span class="font-bold">NOS</span> histoires et <span class="font-bold">notre vision</span> du monde
+              </p>
+              <p class="text-xl text-gray-700">
+                <i class="fas fa-brain text-purple-600 mr-2"></i>
+                Une meilleure compréhension de <span class="font-bold">soi-même</span>
               </p>
               <p class="text-xl text-gray-700">
                 <i class="fas fa-users text-[#4A90E2] mr-2"></i>
                 Une communauté qui se comprend mieux
               </p>
               <p class="text-xl text-gray-700">
-                <i class="fas fa-comments text-green-500 mr-2"></i>
-                Un langage commun à travers la musique
+                <i class="fas fa-lightbulb text-yellow-500 mr-2"></i>
+                Tes réflexions qui deviennent <span class="font-bold">tangibles</span>
               </p>
             </div>
             <div class="mt-8 inline-block bg-gradient-to-r from-orange-100 to-yellow-100 px-8 py-4 rounded-2xl">
               <p class="text-2xl font-bold text-gray-800">
                 MÉLOGRAPHIE =<br/>
+                <span class="text-purple-600">Comprendre qui je suis</span> +<br/>
                 <span class="text-[#FF8C42]">Énergie créative</span> +
-                <span class="text-[#4A90E2]"> Connexion sociale</span> +
+                <span class="text-[#4A90E2]"> Connexion sociale</span> +<br/>
                 <span class="text-green-600"> Compréhension mutuelle</span>
               </p>
             </div>
@@ -815,7 +833,7 @@ app.get('/', (c) => {
             {/* Colonne 1 */}
             <div>
               <h3 class="text-2xl font-bold mb-4" style="color: #FF8C42;">🎵 Mélographie</h3>
-              <p class="text-gray-400 text-sm mb-2">Écris ta musique, partage ton histoire</p>
+              <p class="text-gray-400 text-sm mb-2">Écris ta musique, explore ton monde intérieur</p>
               <p class="text-gray-500 text-xs">© 2026 Mélographie</p>
             </div>
 
