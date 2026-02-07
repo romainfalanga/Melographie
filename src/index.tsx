@@ -12,9 +12,12 @@ app.get('/', (c) => {
       <nav class="fixed top-0 w-full bg-white/95 backdrop-blur-sm shadow-md z-50">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div class="flex justify-between items-center h-16">
+            {/* Logo */}
             <div class="flex items-center">
-              <span class="text-2xl font-bold" style="color: #FF8C42;">🎵 Mélographie</span>
+              <span class="text-xl sm:text-2xl font-bold" style="color: #FF8C42;">🎵 Mélographie</span>
             </div>
+            
+            {/* Desktop Menu */}
             <div class="hidden md:flex space-x-6">
               <a href="#concept" class="text-gray-700 hover:text-[#FF8C42] transition">Le Concept</a>
               <a href="#pour-qui" class="text-gray-700 hover:text-[#FF8C42] transition">Pour Qui ?</a>
@@ -23,38 +26,59 @@ app.get('/', (c) => {
               <a href="#animateur" class="text-gray-700 hover:text-[#FF8C42] transition">L'Animateur</a>
               <a href="#contact" class="btn-primary text-white px-6 py-2 rounded-full font-semibold">Contact</a>
             </div>
+            
+            {/* Mobile Menu Button */}
+            <button 
+              onclick="toggleMobileMenu()" 
+              class="md:hidden text-gray-700 hover:text-[#FF8C42] transition p-2"
+              aria-label="Menu"
+            >
+              <i class="fas fa-bars text-2xl"></i>
+            </button>
+          </div>
+        </div>
+        
+        {/* Mobile Menu */}
+        <div id="mobile-menu" class="mobile-menu">
+          <div class="px-4 py-4 space-y-3">
+            <a href="#concept" class="block py-2 text-gray-700 hover:text-[#FF8C42] transition border-b border-gray-100">🎨 Le Concept</a>
+            <a href="#pour-qui" class="block py-2 text-gray-700 hover:text-[#FF8C42] transition border-b border-gray-100">👥 Pour Qui ?</a>
+            <a href="#comment" class="block py-2 text-gray-700 hover:text-[#FF8C42] transition border-b border-gray-100">🔄 Comment ?</a>
+            <a href="#pourquoi" class="block py-2 text-gray-700 hover:text-[#FF8C42] transition border-b border-gray-100">💡 Pourquoi ?</a>
+            <a href="#animateur" class="block py-2 text-gray-700 hover:text-[#FF8C42] transition border-b border-gray-100">👨‍🎤 L'Animateur</a>
+            <a href="#contact" class="block mt-4 text-center btn-primary text-white px-6 py-3 rounded-full font-semibold">📧 Contact</a>
           </div>
         </div>
       </nav>
 
       {/* HERO Section */}
       <section id="hero" class="relative min-h-screen flex items-center justify-center gradient-orange text-white overflow-hidden">
-        <div class="absolute inset-0 opacity-10">
+        {/* Reduced floating emojis for mobile performance */}
+        <div class="absolute inset-0 opacity-10 hidden md:block">
           <div class="absolute top-20 left-10 text-6xl float-animation">🎵</div>
           <div class="absolute top-40 right-20 text-5xl float-animation" style="animation-delay: 1s;">🎶</div>
           <div class="absolute bottom-40 left-1/4 text-7xl float-animation" style="animation-delay: 2s;">🎸</div>
-          <div class="absolute bottom-60 right-1/3 text-6xl float-animation" style="animation-delay: 1.5s;">🎹</div>
         </div>
         
-        <div class="max-w-5xl mx-auto px-4 text-center z-10">
-          <h1 class="text-5xl md:text-7xl font-bold mb-6 text-shadow">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 text-center z-10 fade-in-up">
+          <h1 class="text-4xl sm:text-5xl md:text-7xl font-bold mb-4 sm:mb-6 text-shadow">
             MÉLOGRAPHIE
           </h1>
-          <p class="text-2xl md:text-3xl font-semibold mb-4 text-shadow">
+          <p class="text-xl sm:text-2xl md:text-3xl font-semibold mb-3 sm:mb-4 text-shadow">
             Écris ta musique, explore ton monde intérieur
           </p>
-          <p class="text-lg md:text-xl mb-8 max-w-3xl mx-auto opacity-95">
+          <p class="text-base sm:text-lg md:text-xl mb-6 sm:mb-8 max-w-3xl mx-auto opacity-95">
             Des ateliers de création musicale assistée par IA pour les personnes en situation de handicap psychique dans les GEMs
           </p>
-          <p class="text-lg md:text-xl mb-12 max-w-2xl mx-auto font-light">
+          <p class="text-base sm:text-lg md:text-xl mb-8 sm:mb-12 max-w-2xl mx-auto font-light">
             Transforme ton vécu, tes réflexions, ta vision du monde en musique professionnelle. Entends tes propres pensées et comprends-toi mieux.<br/>
             <span class="font-semibold">L'IA est l'orchestre, toi tu es l'auteur.</span>
           </p>
-          <div class="flex flex-col sm:flex-row gap-4 justify-center">
-            <a href="#concept" class="bg-white text-[#FF8C42] px-8 py-4 rounded-full font-bold text-lg hover:bg-gray-100 transition shadow-lg">
+          <div class="flex flex-col sm:flex-row gap-3 sm:gap-4 justify-center max-w-md sm:max-w-none mx-auto">
+            <a href="#concept" class="bg-white text-[#FF8C42] px-6 sm:px-8 py-3 sm:py-4 rounded-full font-bold text-base sm:text-lg hover:bg-gray-100 transition shadow-lg pulse-on-hover">
               <i class="fas fa-play-circle mr-2"></i>Découvrir le projet
             </a>
-            <a href="#contact" class="border-2 border-white text-white px-8 py-4 rounded-full font-bold text-lg hover:bg-white hover:text-[#FF8C42] transition">
+            <a href="#contact" class="border-2 border-white text-white px-6 sm:px-8 py-3 sm:py-4 rounded-full font-bold text-base sm:text-lg hover:bg-white hover:text-[#FF8C42] transition">
               <i class="fas fa-envelope mr-2"></i>Accueillir l'atelier
             </a>
           </div>
@@ -628,9 +652,9 @@ app.get('/', (c) => {
       </section>
 
       {/* INFORMATIONS PRATIQUES Section */}
-      <section id="infos" class="py-20 bg-white">
-        <div class="max-w-6xl mx-auto px-4">
-          <h2 class="text-4xl md:text-5xl font-bold text-center mb-16 section-title">
+      <section id="infos" class="section-spacing bg-white">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6">
+          <h2 class="text-3xl sm:text-4xl md:text-5xl font-bold mb-12 sm:mb-16 section-title scroll-reveal">
             Informations pratiques
           </h2>
 
