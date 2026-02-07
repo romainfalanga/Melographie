@@ -160,30 +160,6 @@ app.get('/', (c) => {
             </div>
           </div>
 
-          <div class="bg-gradient-to-r from-orange-100 to-yellow-100 p-8 rounded-2xl shadow-lg">
-            <h3 class="text-2xl font-bold mb-4 text-center">
-              <i class="fas fa-star mr-2 text-[#FFD700]"></i>Mélographie est particulièrement adapté pour :
-            </h3>
-            <div class="grid md:grid-cols-2 gap-4 text-gray-700">
-              <div class="flex items-start">
-                <i class="fas fa-check text-green-500 mr-3 mt-1"></i>
-                <span>Les personnes qui ont du mal à s'exprimer verbalement</span>
-              </div>
-              <div class="flex items-start">
-                <i class="fas fa-check text-green-500 mr-3 mt-1"></i>
-                <span>Ceux qui cherchent un langage commun pour se comprendre mutuellement</span>
-              </div>
-              <div class="flex items-start">
-                <i class="fas fa-check text-green-500 mr-3 mt-1"></i>
-                <span>Les groupes qui veulent créer une identité collective forte</span>
-              </div>
-              <div class="flex items-start">
-                <i class="fas fa-check text-green-500 mr-3 mt-1"></i>
-                <span>Les adhérents qui veulent valoriser leur créativité</span>
-              </div>
-            </div>
-          </div>
-
           <div class="mt-12 text-center">
             <p class="text-lg text-gray-600 mb-2">
               <i class="fas fa-map-marker-alt mr-2 text-[#FF8C42]"></i>
