@@ -13,7 +13,7 @@ app.get('/', (c) => {
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div class="flex justify-between items-center h-16">
             <div class="flex items-center">
-              <span class="text-2xl font-bold" style="color: #FF8C42;">🎵 Musique Orange</span>
+              <span class="text-2xl font-bold" style="color: #FF8C42;">🎵 Mélographie</span>
             </div>
             <div class="hidden md:flex space-x-6">
               <a href="#concept" class="text-gray-700 hover:text-[#FF8C42] transition">Le Concept</a>
@@ -36,9 +36,9 @@ app.get('/', (c) => {
           <div class="absolute bottom-60 right-1/3 text-6xl float-animation" style="animation-delay: 1.5s;">🎹</div>
         </div>
         
-        <div class="max-w-5xl mx-auto px-4 text-center z-10" data-aos="fade-up">
+        <div class="max-w-5xl mx-auto px-4 text-center z-10">
           <h1 class="text-5xl md:text-7xl font-bold mb-6 text-shadow">
-            MUSIQUE ORANGE
+            MÉLOGRAPHIE
           </h1>
           <p class="text-2xl md:text-3xl font-semibold mb-4 text-shadow">
             Écris ta musique, partage ton histoire
@@ -64,19 +64,19 @@ app.get('/', (c) => {
       {/* CONCEPT Section */}
       <section id="concept" class="py-20 bg-white">
         <div class="max-w-6xl mx-auto px-4">
-          <h2 class="text-4xl md:text-5xl font-bold text-center mb-16 section-title" data-aos="fade-up">
-            C'est quoi, Musique Orange ?
+          <h2 class="text-4xl md:text-5xl font-bold text-center mb-16 section-title">
+            C'est quoi, Mélographie ?
           </h2>
           
-          <div class="text-center mb-12" data-aos="fade-up" data-aos-delay="100">
+          <div class="text-center mb-12">
             <p class="text-xl md:text-2xl text-gray-700 max-w-4xl mx-auto leading-relaxed">
-              Musique Orange, c'est un atelier de création musicale où tu exprimes ton vécu à travers des <span class="font-semibold text-[#FF8C42]">chansons personnalisées</span>, avec l'aide de l'intelligence artificielle.
+              Mélographie, c'est un atelier de création musicale où tu exprimes ton vécu à travers des <span class="font-semibold text-[#FF8C42]">chansons personnalisées</span>, avec l'aide de l'intelligence artificielle.
             </p>
           </div>
 
           <div class="grid md:grid-cols-2 gap-8 mb-12">
             {/* Ce que ce N'EST PAS */}
-            <div class="bg-red-50 p-8 rounded-2xl card-hover" data-aos="fade-right">
+            <div class="bg-red-50 p-8 rounded-2xl card-hover">
               <h3 class="text-2xl font-bold mb-6 text-red-600">
                 <i class="fas fa-times-circle mr-2"></i>Ce que ce N'EST PAS
               </h3>
@@ -97,7 +97,7 @@ app.get('/', (c) => {
             </div>
 
             {/* Ce que c'EST */}
-            <div class="bg-green-50 p-8 rounded-2xl card-hover" data-aos="fade-left">
+            <div class="bg-green-50 p-8 rounded-2xl card-hover">
               <h3 class="text-2xl font-bold mb-6 text-green-600">
                 <i class="fas fa-check-circle mr-2"></i>Ce que c'EST
               </h3>
@@ -127,15 +127,15 @@ app.get('/', (c) => {
       {/* POUR QUI Section */}
       <section id="pour-qui" class="py-20 bg-gray-50 wave-pattern">
         <div class="max-w-6xl mx-auto px-4">
-          <h2 class="text-4xl md:text-5xl font-bold text-center mb-16 section-title" data-aos="fade-up">
+          <h2 class="text-4xl md:text-5xl font-bold text-center mb-16 section-title">
             Pour qui ?
           </h2>
 
           <div class="grid md:grid-cols-2 gap-8 mb-12">
-            <div class="bg-white p-8 rounded-2xl shadow-lg card-hover" data-aos="fade-up">
+            <div class="bg-white p-8 rounded-2xl shadow-lg card-hover">
               <div class="text-5xl mb-4">👥</div>
               <h3 class="text-2xl font-bold mb-4 text-[#FF8C42]">Les participants</h3>
-              <p class="text-gray-700 mb-4">Les ateliers Musique Orange s'adressent à :</p>
+              <p class="text-gray-700 mb-4">Les ateliers Mélographie s'adressent à :</p>
               <ul class="space-y-2 text-gray-700">
                 <li><i class="fas fa-user-friends mr-2 text-[#FF8C42]"></i>Adultes accueillis par les GEMs</li>
                 <li><i class="fas fa-brain mr-2 text-[#FF8C42]"></i>Personnes en situation de handicap psychique</li>
@@ -147,7 +147,7 @@ app.get('/', (c) => {
               </ul>
             </div>
 
-            <div class="bg-white p-8 rounded-2xl shadow-lg card-hover" data-aos="fade-up" data-aos-delay="100">
+            <div class="bg-white p-8 rounded-2xl shadow-lg card-hover">
               <div class="text-5xl mb-4">🏠</div>
               <h3 class="text-2xl font-bold mb-4 text-[#4A90E2]">Qu'est-ce qu'un GEM ?</h3>
               <p class="text-gray-700 mb-4">
@@ -161,9 +161,9 @@ app.get('/', (c) => {
             </div>
           </div>
 
-          <div class="bg-gradient-to-r from-orange-100 to-yellow-100 p-8 rounded-2xl shadow-lg" data-aos="fade-up">
+          <div class="bg-gradient-to-r from-orange-100 to-yellow-100 p-8 rounded-2xl shadow-lg">
             <h3 class="text-2xl font-bold mb-4 text-center">
-              <i class="fas fa-star mr-2 text-[#FFD700]"></i>Musique Orange est particulièrement adapté pour :
+              <i class="fas fa-star mr-2 text-[#FFD700]"></i>Mélographie est particulièrement adapté pour :
             </h3>
             <div class="grid md:grid-cols-2 gap-4 text-gray-700">
               <div class="flex items-start">
@@ -185,7 +185,7 @@ app.get('/', (c) => {
             </div>
           </div>
 
-          <div class="mt-12 text-center" data-aos="fade-up">
+          <div class="mt-12 text-center">
             <p class="text-lg text-gray-600 mb-2">
               <i class="fas fa-map-marker-alt mr-2 text-[#FF8C42]"></i>
               <span class="font-semibold">Région PACA</span>
@@ -199,14 +199,14 @@ app.get('/', (c) => {
       {/* COMMENT Section */}
       <section id="comment" class="py-20 bg-white">
         <div class="max-w-6xl mx-auto px-4">
-          <h2 class="text-4xl md:text-5xl font-bold text-center mb-8 section-title" data-aos="fade-up">
+          <h2 class="text-4xl md:text-5xl font-bold text-center mb-8 section-title">
             Comment ça marche ?
           </h2>
-          <p class="text-center text-xl text-gray-600 mb-16" data-aos="fade-up">
+          <p class="text-center text-xl text-gray-600 mb-16">
             La Boucle Orange : De l'écoute à la création collective
           </p>
 
-          <div class="text-center mb-12" data-aos="fade-up">
+          <div class="text-center mb-12">
             <p class="text-lg text-gray-700 max-w-3xl mx-auto">
               Chaque atelier dure <span class="font-bold text-[#FF8C42]">3h30</span> et suit un processus en 3 phases.<br/>
               L'idée ? Créer un <span class="font-semibold">cycle vertueux</span> où chaque création inspire les suivantes.
@@ -216,7 +216,7 @@ app.get('/', (c) => {
           {/* LA BOUCLE ORANGE - Flowchart */}
           <div class="max-w-3xl mx-auto mb-16">
             {/* Phase 1 */}
-            <div class="bg-gradient-to-br from-orange-100 to-orange-200 p-8 rounded-3xl shadow-xl mb-8" data-aos="zoom-in">
+            <div class="bg-gradient-to-br from-orange-100 to-orange-200 p-8 rounded-3xl shadow-xl mb-8">
               <div class="text-center">
                 <div class="text-6xl mb-4">🗣️</div>
                 <h3 class="text-3xl font-bold mb-2 text-[#FF8C42]">PHASE 1 (~1h)</h3>
@@ -252,10 +252,10 @@ app.get('/', (c) => {
               </div>
             </div>
 
-            <div class="flowchart-arrow" data-aos="fade"></div>
+            <div class="flowchart-arrow"></div>
 
             {/* Phase 2 */}
-            <div class="bg-gradient-to-br from-blue-100 to-blue-200 p-8 rounded-3xl shadow-xl my-8" data-aos="zoom-in">
+            <div class="bg-gradient-to-br from-blue-100 to-blue-200 p-8 rounded-3xl shadow-xl my-8">
               <div class="text-center">
                 <div class="text-6xl mb-4">🤖</div>
                 <h3 class="text-3xl font-bold mb-2 text-[#4A90E2]">PHASE 2</h3>
@@ -291,10 +291,10 @@ app.get('/', (c) => {
               </div>
             </div>
 
-            <div class="flowchart-arrow" data-aos="fade"></div>
+            <div class="flowchart-arrow"></div>
 
             {/* Phase 3 */}
-            <div class="bg-gradient-to-br from-purple-100 to-purple-200 p-8 rounded-3xl shadow-xl mt-8" data-aos="zoom-in">
+            <div class="bg-gradient-to-br from-purple-100 to-purple-200 p-8 rounded-3xl shadow-xl mt-8">
               <div class="text-center">
                 <div class="text-6xl mb-4">✨</div>
                 <h3 class="text-3xl font-bold mb-2 text-purple-600">PHASE 3</h3>
@@ -323,10 +323,10 @@ app.get('/', (c) => {
               </div>
             </div>
 
-            <div class="flowchart-arrow" data-aos="fade"></div>
+            <div class="flowchart-arrow"></div>
 
             {/* La Boucle est Bouclée */}
-            <div class="bg-gradient-to-br from-yellow-100 to-orange-200 p-8 rounded-3xl shadow-xl mt-8 text-center" data-aos="zoom-in">
+            <div class="bg-gradient-to-br from-yellow-100 to-orange-200 p-8 rounded-3xl shadow-xl mt-8 text-center">
               <div class="text-6xl mb-4">🔁</div>
               <h3 class="text-3xl font-bold mb-4 text-[#FF8C42]">LA BOUCLE EST BOUCLÉE</h3>
               <p class="text-lg text-gray-700 mb-4">
@@ -347,16 +347,16 @@ app.get('/', (c) => {
       {/* POURQUOI Section */}
       <section id="pourquoi" class="py-20 bg-gray-50">
         <div class="max-w-6xl mx-auto px-4">
-          <h2 class="text-4xl md:text-5xl font-bold text-center mb-8 section-title" data-aos="fade-up">
+          <h2 class="text-4xl md:text-5xl font-bold text-center mb-8 section-title">
             Pourquoi ça marche ?
           </h2>
-          <p class="text-center text-xl text-gray-600 mb-16" data-aos="fade-up">
-            L'esprit Musique Orange
+          <p class="text-center text-xl text-gray-600 mb-16">
+            L'esprit Mélographie
           </p>
 
           <div class="grid md:grid-cols-3 gap-8 mb-12">
             {/* On s'entraide */}
-            <div class="bg-white p-8 rounded-2xl shadow-lg card-hover text-center" data-aos="fade-up">
+            <div class="bg-white p-8 rounded-2xl shadow-lg card-hover text-center">
               <div class="text-6xl mb-4">🧡</div>
               <h3 class="text-2xl font-bold mb-4 text-[#FF8C42]">ON S'ENTRAIDE</h3>
               <p class="text-gray-700">
@@ -365,7 +365,7 @@ app.get('/', (c) => {
             </div>
 
             {/* On se comprend */}
-            <div class="bg-white p-8 rounded-2xl shadow-lg card-hover text-center" data-aos="fade-up" data-aos-delay="100">
+            <div class="bg-white p-8 rounded-2xl shadow-lg card-hover text-center">
               <div class="text-6xl mb-4">🔍</div>
               <h3 class="text-2xl font-bold mb-4 text-[#4A90E2]">ON SE COMPREND</h3>
               <p class="text-gray-700 text-sm mb-3">
@@ -380,7 +380,7 @@ app.get('/', (c) => {
             </div>
 
             {/* On crée ensemble */}
-            <div class="bg-white p-8 rounded-2xl shadow-lg card-hover text-center" data-aos="fade-up" data-aos-delay="200">
+            <div class="bg-white p-8 rounded-2xl shadow-lg card-hover text-center">
               <div class="text-6xl mb-4">🎨</div>
               <h3 class="text-2xl font-bold mb-4 text-purple-600">ON CRÉE ENSEMBLE</h3>
               <p class="text-gray-700">
@@ -390,9 +390,9 @@ app.get('/', (c) => {
           </div>
 
           {/* Ce qui rend unique */}
-          <div class="bg-gradient-to-br from-orange-50 to-yellow-50 p-10 rounded-3xl shadow-xl" data-aos="fade-up">
+          <div class="bg-gradient-to-br from-orange-50 to-yellow-50 p-10 rounded-3xl shadow-xl">
             <h3 class="text-3xl font-bold mb-8 text-center text-[#FF8C42]">
-              <i class="fas fa-gem mr-2"></i>Ce qui rend Musique Orange UNIQUE
+              <i class="fas fa-gem mr-2"></i>Ce qui rend Mélographie UNIQUE
             </h3>
             <div class="grid md:grid-cols-2 gap-6">
               <div class="flex items-start">
@@ -413,7 +413,7 @@ app.get('/', (c) => {
                 <div class="bg-purple-500 text-white rounded-full w-8 h-8 flex items-center justify-center flex-shrink-0 mt-1">✓</div>
                 <div class="ml-4">
                   <p class="font-bold text-gray-800 mb-1">Inter-GEMs (bientôt)</p>
-                  <p class="text-gray-600 text-sm">Connexion possible avec d'autres ateliers Musique Orange via une plateforme en ligne</p>
+                  <p class="text-gray-600 text-sm">Connexion possible avec d'autres ateliers Mélographie via une plateforme en ligne</p>
                 </div>
               </div>
               <div class="flex items-start">
@@ -427,7 +427,7 @@ app.get('/', (c) => {
           </div>
 
           {/* L'Impact */}
-          <div class="mt-12 text-center bg-white p-10 rounded-3xl shadow-xl" data-aos="zoom-in">
+          <div class="mt-12 text-center bg-white p-10 rounded-3xl shadow-xl">
             <h3 class="text-3xl font-bold mb-6 text-gray-800">🎯 L'IMPACT</h3>
             <div class="space-y-4 max-w-2xl mx-auto">
               <p class="text-xl text-gray-700">
@@ -445,7 +445,7 @@ app.get('/', (c) => {
             </div>
             <div class="mt-8 inline-block bg-gradient-to-r from-orange-100 to-yellow-100 px-8 py-4 rounded-2xl">
               <p class="text-2xl font-bold text-gray-800">
-                MUSIQUE ORANGE =<br/>
+                MÉLOGRAPHIE =<br/>
                 <span class="text-[#FF8C42]">Énergie créative</span> +
                 <span class="text-[#4A90E2]"> Connexion sociale</span> +
                 <span class="text-green-600"> Compréhension mutuelle</span>
@@ -458,11 +458,11 @@ app.get('/', (c) => {
       {/* ANIMATEUR Section */}
       <section id="animateur" class="py-20 bg-white">
         <div class="max-w-5xl mx-auto px-4">
-          <h2 class="text-4xl md:text-5xl font-bold text-center mb-16 section-title" data-aos="fade-up">
+          <h2 class="text-4xl md:text-5xl font-bold text-center mb-16 section-title">
             Qui anime les ateliers ?
           </h2>
 
-          <div class="bg-gradient-to-br from-orange-50 to-blue-50 rounded-3xl shadow-2xl overflow-hidden" data-aos="zoom-in">
+          <div class="bg-gradient-to-br from-orange-50 to-blue-50 rounded-3xl shadow-2xl overflow-hidden">
             <div class="md:flex">
               <div class="md:w-1/3 bg-gradient-to-br from-[#FF8C42] to-[#FF6B1A] p-8 flex items-center justify-center">
                 <div class="text-center">
@@ -476,7 +476,7 @@ app.get('/', (c) => {
               
               <div class="md:w-2/3 p-8">
                 <p class="text-xl text-gray-700 mb-6 leading-relaxed">
-                  Je m'appelle Romain, et je suis l'<span class="font-semibold text-[#FF8C42]">initiateur du projet Musique Orange</span>.
+                  Je m'appelle Romain, et je suis l'<span class="font-semibold text-[#FF8C42]">initiateur du projet Mélographie</span>.
                 </p>
 
                 <h4 class="text-2xl font-bold mb-4 text-[#FF8C42]">
@@ -498,7 +498,7 @@ app.get('/', (c) => {
                 </ul>
 
                 <h4 class="text-2xl font-bold mb-4 text-[#4A90E2]">
-                  <i class="fas fa-question-circle mr-2"></i>Pourquoi Musique Orange ?
+                  <i class="fas fa-question-circle mr-2"></i>Pourquoi Mélographie ?
                 </h4>
                 <ul class="space-y-2 text-gray-700 mb-6">
                   <li class="flex items-start">
@@ -550,7 +550,7 @@ app.get('/', (c) => {
           </div>
 
           {/* Statut juridique */}
-          <div class="mt-8 bg-gray-100 p-6 rounded-xl" data-aos="fade-up">
+          <div class="mt-8 bg-gray-100 p-6 rounded-xl">
             <h4 class="text-xl font-bold mb-4 text-gray-800">
               <i class="fas fa-briefcase mr-2 text-[#FF8C42]"></i>Statut juridique
             </h4>
@@ -575,13 +575,13 @@ app.get('/', (c) => {
       {/* TÉMOIGNAGES Section (placeholder) */}
       <section id="temoignages" class="py-20 bg-gray-50">
         <div class="max-w-5xl mx-auto px-4 text-center">
-          <h2 class="text-4xl md:text-5xl font-bold mb-8 section-title" data-aos="fade-up">
+          <h2 class="text-4xl md:text-5xl font-bold mb-8 section-title">
             Ce qu'ils en disent
           </h2>
-          <div class="bg-white p-12 rounded-3xl shadow-lg" data-aos="zoom-in">
+          <div class="bg-white p-12 rounded-3xl shadow-lg">
             <div class="text-6xl mb-6 opacity-50">🎵</div>
             <p class="text-xl text-gray-600 mb-4">
-              Les premiers ateliers Musique Orange démarrent en 2026.
+              Les premiers ateliers Mélographie démarrent en 2026.
             </p>
             <p class="text-lg text-gray-500">
               Bientôt, vous pourrez lire ici les témoignages des participants et des responsables de GEMs.
@@ -593,13 +593,13 @@ app.get('/', (c) => {
       {/* INFORMATIONS PRATIQUES Section */}
       <section id="infos" class="py-20 bg-white">
         <div class="max-w-6xl mx-auto px-4">
-          <h2 class="text-4xl md:text-5xl font-bold text-center mb-16 section-title" data-aos="fade-up">
+          <h2 class="text-4xl md:text-5xl font-bold text-center mb-16 section-title">
             Informations pratiques
           </h2>
 
           <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
             {/* Durée */}
-            <div class="bg-gradient-to-br from-orange-50 to-orange-100 p-6 rounded-2xl shadow-lg card-hover" data-aos="fade-up">
+            <div class="bg-gradient-to-br from-orange-50 to-orange-100 p-6 rounded-2xl shadow-lg card-hover">
               <div class="text-5xl mb-4">⏱️</div>
               <h3 class="text-xl font-bold mb-3 text-[#FF8C42]">DURÉE</h3>
               <ul class="text-gray-700 space-y-2">
@@ -610,7 +610,7 @@ app.get('/', (c) => {
             </div>
 
             {/* Participants */}
-            <div class="bg-gradient-to-br from-blue-50 to-blue-100 p-6 rounded-2xl shadow-lg card-hover" data-aos="fade-up" data-aos-delay="100">
+            <div class="bg-gradient-to-br from-blue-50 to-blue-100 p-6 rounded-2xl shadow-lg card-hover">
               <div class="text-5xl mb-4">👥</div>
               <h3 class="text-xl font-bold mb-3 text-[#4A90E2]">PARTICIPANTS</h3>
               <ul class="text-gray-700 space-y-2">
@@ -621,7 +621,7 @@ app.get('/', (c) => {
             </div>
 
             {/* Lieu */}
-            <div class="bg-gradient-to-br from-green-50 to-green-100 p-6 rounded-2xl shadow-lg card-hover" data-aos="fade-up" data-aos-delay="200">
+            <div class="bg-gradient-to-br from-green-50 to-green-100 p-6 rounded-2xl shadow-lg card-hover">
               <div class="text-5xl mb-4">📍</div>
               <h3 class="text-xl font-bold mb-3 text-green-600">LIEU</h3>
               <ul class="text-gray-700 space-y-2">
@@ -632,7 +632,7 @@ app.get('/', (c) => {
             </div>
 
             {/* Matériel */}
-            <div class="bg-gradient-to-br from-purple-50 to-purple-100 p-6 rounded-2xl shadow-lg card-hover" data-aos="fade-up">
+            <div class="bg-gradient-to-br from-purple-50 to-purple-100 p-6 rounded-2xl shadow-lg card-hover">
               <div class="text-5xl mb-4">💻</div>
               <h3 class="text-xl font-bold mb-3 text-purple-600">MATÉRIEL</h3>
               <ul class="text-gray-700 space-y-2">
@@ -642,7 +642,7 @@ app.get('/', (c) => {
             </div>
 
             {/* Public */}
-            <div class="bg-gradient-to-br from-yellow-50 to-yellow-100 p-6 rounded-2xl shadow-lg card-hover" data-aos="fade-up" data-aos-delay="100">
+            <div class="bg-gradient-to-br from-yellow-50 to-yellow-100 p-6 rounded-2xl shadow-lg card-hover">
               <div class="text-5xl mb-4">📋</div>
               <h3 class="text-xl font-bold mb-3 text-yellow-600">PUBLIC</h3>
               <ul class="text-gray-700 space-y-2">
@@ -653,7 +653,7 @@ app.get('/', (c) => {
             </div>
 
             {/* Tarifs */}
-            <div class="bg-gradient-to-br from-pink-50 to-pink-100 p-6 rounded-2xl shadow-lg card-hover" data-aos="fade-up" data-aos-delay="200">
+            <div class="bg-gradient-to-br from-pink-50 to-pink-100 p-6 rounded-2xl shadow-lg card-hover">
               <div class="text-5xl mb-4">💰</div>
               <h3 class="text-xl font-bold mb-3 text-pink-600">TARIFS</h3>
               <ul class="text-gray-700 space-y-2">
@@ -666,7 +666,7 @@ app.get('/', (c) => {
           </div>
 
           {/* CTA Comment réserver */}
-          <div class="mt-12 text-center bg-gradient-to-r from-orange-100 to-yellow-100 p-8 rounded-3xl shadow-xl" data-aos="zoom-in">
+          <div class="mt-12 text-center bg-gradient-to-r from-orange-100 to-yellow-100 p-8 rounded-3xl shadow-xl">
             <h3 class="text-2xl font-bold mb-4 text-gray-800">
               <i class="fas fa-calendar-check mr-2 text-[#FF8C42]"></i>Comment réserver ?
             </h3>
@@ -683,11 +683,11 @@ app.get('/', (c) => {
       {/* CONTACT Section */}
       <section id="contact" class="py-20 bg-gradient-to-br from-orange-50 to-blue-50">
         <div class="max-w-4xl mx-auto px-4">
-          <h2 class="text-4xl md:text-5xl font-bold text-center mb-8 section-title" data-aos="fade-up">
+          <h2 class="text-4xl md:text-5xl font-bold text-center mb-8 section-title">
             Vous êtes un GEM et vous voulez accueillir l'atelier ?
           </h2>
           
-          <div class="text-center mb-12" data-aos="fade-up">
+          <div class="text-center mb-12">
             <p class="text-xl text-gray-700 mb-6">💌 Contactez-moi pour :</p>
             <div class="grid md:grid-cols-2 gap-4 max-w-2xl mx-auto">
               <div class="flex items-start">
@@ -710,7 +710,7 @@ app.get('/', (c) => {
           </div>
 
           {/* Contact Form */}
-          <div class="bg-white p-8 md:p-12 rounded-3xl shadow-2xl" data-aos="zoom-in">
+          <div class="bg-white p-8 md:p-12 rounded-3xl shadow-2xl">
             <form name="contact" method="POST" data-netlify="true" class="space-y-6">
               <input type="hidden" name="form-name" value="contact" />
               
@@ -801,7 +801,7 @@ app.get('/', (c) => {
               </p>
               <p class="text-lg text-[#FF8C42] font-semibold">
                 <i class="fas fa-envelope mr-2"></i>
-                <a href="mailto:contact@musiqueorange.fr" class="hover:underline">contact@musiqueorange.fr</a>
+                <a href="mailto:contact@melographie.fr" class="hover:underline">contact@melographie.fr</a>
               </p>
             </div>
           </div>
@@ -814,9 +814,9 @@ app.get('/', (c) => {
           <div class="grid md:grid-cols-4 gap-8 mb-8">
             {/* Colonne 1 */}
             <div>
-              <h3 class="text-2xl font-bold mb-4" style="color: #FF8C42;">🎵 Musique Orange</h3>
+              <h3 class="text-2xl font-bold mb-4" style="color: #FF8C42;">🎵 Mélographie</h3>
               <p class="text-gray-400 text-sm mb-2">Écris ta musique, partage ton histoire</p>
-              <p class="text-gray-500 text-xs">© 2026 Musique Orange</p>
+              <p class="text-gray-500 text-xs">© 2026 Mélographie</p>
             </div>
 
             {/* Colonne 2 */}

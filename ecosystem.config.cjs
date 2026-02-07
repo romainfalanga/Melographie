@@ -1,7 +1,7 @@
 module.exports = {
   apps: [
     {
-      name: 'musique-orange',
+      name: 'melographie',
       script: 'npx',
       args: 'wrangler pages dev dist --ip 0.0.0.0 --port 3000',
       env: {
