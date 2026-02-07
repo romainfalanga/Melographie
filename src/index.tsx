@@ -322,20 +322,24 @@ app.get('/', (c) => {
       {/* POURQUOI Section */}
       <section id="pourquoi" class="py-20 bg-gray-50">
         <div class="max-w-6xl mx-auto px-4">
-          <h2 class="text-4xl md:text-5xl font-bold text-center mb-8 section-title">
-            Pourquoi ça marche ?
-          </h2>
-          <p class="text-center text-xl text-gray-600 mb-16">
+          <h2 class="text-4xl md:text-5xl font-bold text-center mb-16 section-title">
             L'esprit Mélographie
-          </p>
+          </h2>
 
           <div class="grid md:grid-cols-3 gap-8 mb-12">
             {/* On s'entraide */}
             <div class="bg-white p-8 rounded-2xl shadow-lg card-hover text-center">
               <div class="text-6xl mb-4">🧡</div>
               <h3 class="text-2xl font-bold mb-4 text-[#FF8C42]">ON S'ENTRAIDE</h3>
-              <p class="text-gray-700">
-                Tes mots inspirent les autres. Les autres t'aident à trouver tes phrases. Personne n'est seul dans sa création. <span class="font-semibold">Ensemble, on va plus loin.</span>
+              <p class="text-gray-700 text-sm mb-3">
+                <span class="font-semibold">Le pouvoir du collectif :</span> Tes mots inspirent les autres. Les autres t'aident à trouver tes phrases. Personne n'est seul dans sa création.
+              </p>
+              <div class="text-left text-sm space-y-2 mb-3">
+                <p class="text-gray-700"><span class="font-semibold">• Brainstorming permanent :</span> Les idées circulent librement, se connectent, s'enrichissent mutuellement.</p>
+                <p class="text-gray-700"><span class="font-semibold">• Bienveillance et respect :</span> Chacun apporte sa pierre, sans jugement. On célèbre chaque avancée.</p>
+              </div>
+              <p class="text-gray-700 font-semibold">
+                Ensemble, on va plus loin.
               </p>
             </div>
 
@@ -345,7 +349,7 @@ app.get('/', (c) => {
               <h3 class="text-2xl font-bold mb-4 text-[#4A90E2]">ON SE COMPREND</h3>
               <h4 class="text-base font-bold text-gray-800 mb-2">Toi et les autres</h4>
               <p class="text-gray-700 text-sm mb-3">
-                <span class="font-semibold">Le problème :</span> Quand tu es schizo-affectif, tu as ta propre "grille de lecture" du monde. Parfois, tu es dans ta bulle, difficile à comprendre. Ça crée de la solitude.
+                <span class="font-semibold">Le problème :</span> Parfois, tu as l'impression d'être dans ta bulle, dans ton propre monde. Ta manière de voir les choses est difficile à partager. Ça crée de la solitude.
               </p>
               <p class="text-gray-700 text-sm mb-3">
                 <span class="font-semibold text-[#4A90E2]">La solution Mélographie :</span>
@@ -363,8 +367,15 @@ app.get('/', (c) => {
             <div class="bg-white p-8 rounded-2xl shadow-lg card-hover text-center">
               <div class="text-6xl mb-4">🎨</div>
               <h3 class="text-2xl font-bold mb-4 text-purple-600">ON CRÉE ENSEMBLE</h3>
-              <p class="text-gray-700">
-                Ta voix compte, ton histoire compte. L'IA est l'orchestre, toi tu es l'auteur. Qualité professionnelle : <span class="font-semibold">des vraies musiques, pas des brouillons.</span>
+              <p class="text-gray-700 text-sm mb-3">
+                <span class="font-semibold">Ta voix compte :</span> Ton histoire, ta vision du monde, tes réflexions ont de la valeur. L'IA est l'orchestre, toi tu es l'auteur.
+              </p>
+              <div class="text-left text-sm space-y-2 mb-3">
+                <p class="text-gray-700"><span class="font-semibold">• Qualité professionnelle :</span> Des vraies musiques, pas des brouillons. Tu peux les garder, les partager, en être fier.</p>
+                <p class="text-gray-700"><span class="font-semibold">• Aucune limite :</span> Tous les styles musicaux sont possibles. Rock, rap, jazz, électro... C'est toi qui choisis.</p>
+              </div>
+              <p class="text-gray-700 font-semibold">
+                Ce que tu crées ici, c'est du vrai art.
               </p>
             </div>
           </div>
