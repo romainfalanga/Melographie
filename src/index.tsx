@@ -137,14 +137,12 @@ app.get('/', (c) => {
               <div class="text-5xl mb-4">👥</div>
               <h3 class="text-2xl font-bold mb-4 text-[#FF8C42]">Les participants</h3>
               <p class="text-gray-700 mb-4">Les ateliers Mélographie s'adressent à :</p>
+              <p class="text-gray-700 mb-4 font-semibold">Adultes accueillis par les GEMs</p>
+              <p class="text-gray-600 mb-3 text-sm">Personnes en situation de handicap psychique, résultant de :</p>
               <ul class="space-y-2 text-gray-700">
-                <li><i class="fas fa-user-friends mr-2 text-[#FF8C42]"></i>Adultes accueillis par les GEMs</li>
-                <li><i class="fas fa-brain mr-2 text-[#FF8C42]"></i>Personnes en situation de handicap psychique</li>
-                <li class="ml-6 text-sm">• Troubles schizo-affectifs</li>
+                <li class="ml-6 text-sm">• Troubles psychiques</li>
                 <li class="ml-6 text-sm">• Troubles du spectre autistique (TSA)</li>
-                <li class="ml-6 text-sm">• Traumatisés crâniens (TC)</li>
-                <li class="ml-6 text-sm">• Lésions cérébrales acquises</li>
-                <li class="ml-6 text-sm">• Troubles du neurodéveloppement</li>
+                <li class="ml-6 text-sm">• Traumatisme crânien ou lésion cérébrale acquise</li>
               </ul>
             </div>
 
