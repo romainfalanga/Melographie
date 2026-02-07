@@ -257,6 +257,18 @@ app.get('/', (c) => {
                     <div><span class="font-bold">Création finale :</span> Je génère 10 versions pour que tu aies le choix</div>
                   </li>
                 </ul>
+                <div class="mt-4 bg-yellow-50 p-4 rounded-lg border-l-4 border-yellow-400">
+                  <p class="text-sm text-gray-700 font-semibold mb-2">
+                    <i class="fas fa-clock text-yellow-600 mr-2"></i>
+                    Format court :
+                  </p>
+                  <p class="text-sm text-gray-700">
+                    • <span class="font-bold">1min30 à 2 minutes maximum</span><br/>
+                    • Structure : <span class="font-bold">1 couplet + 1 refrain</span><br/>
+                    • Objectif : <span class="font-bold">Transmettre une idée, une histoire rapidement, aller à l'essentiel</span><br/>
+                    • Tu peux avoir plusieurs musiques sur le même sujet, mais chaque morceau aborde un sujet principal
+                  </p>
+                </div>
                 <div class="mt-4 bg-blue-50 p-4 rounded-lg border-l-4 border-blue-400">
                   <p class="text-sm text-gray-700">
                     <i class="fas fa-info-circle text-blue-500 mr-2"></i>
@@ -273,7 +285,7 @@ app.get('/', (c) => {
               <div class="text-center">
                 <div class="text-6xl mb-4">✨</div>
                 <h3 class="text-3xl font-bold mb-2 text-purple-600">PHASE 3</h3>
-                <p class="text-xl font-semibold text-gray-700">TU SÉLECTIONNES & TU AMÉLIORES</p>
+                <p class="text-xl font-semibold text-gray-700">TU SÉLECTIONNES</p>
               </div>
               <div class="mt-6 bg-white p-6 rounded-xl">
                 <p class="text-gray-700 mb-4">Tu reçois une playlist privée avec tes 10 versions :</p>
@@ -287,12 +299,8 @@ app.get('/', (c) => {
                     <span>Choisis celle qui te parle le plus</span>
                   </li>
                   <li class="flex items-start">
-                    <i class="fas fa-edit text-blue-500 mr-3 mt-1"></i>
-                    <span>Si tu veux, tu peux améliorer (changer un couplet, ajuster le style...)</span>
-                  </li>
-                  <li class="flex items-start">
                     <i class="fas fa-check-circle text-green-500 mr-3 mt-1"></i>
-                    <span>Ou alors, elle est parfaite telle quelle !</span>
+                    <span>C'est ta préférée ? Parfait, elle est prête !</span>
                   </li>
                 </ul>
               </div>
@@ -313,6 +321,48 @@ app.get('/', (c) => {
                   <span class="text-[#FF8C42]">→</span><br/>
                   Ce qu'ils créent t'inspire
                 </p>
+              </div>
+            </div>
+
+            <div class="flowchart-arrow"></div>
+
+            {/* TU VEUX AMÉLIORER ? (optionnel) */}
+            <div class="bg-gradient-to-br from-green-100 to-green-200 p-8 rounded-3xl shadow-xl mt-8">
+              <div class="text-center">
+                <div class="text-6xl mb-4">🔄</div>
+                <h3 class="text-3xl font-bold mb-2 text-green-600">TU VEUX AMÉLIORER ?</h3>
+                <p class="text-lg font-semibold text-gray-700">(Optionnel - Boucle rétroactive)</p>
+              </div>
+              <div class="mt-6 bg-white p-6 rounded-xl">
+                <p class="text-gray-700 mb-4">
+                  La boucle est bouclée, mais si tu veux affiner ta musique, tu peux :
+                </p>
+                <ul class="space-y-3 text-gray-700">
+                  <li class="flex items-start">
+                    <i class="fas fa-edit text-green-500 mr-3 mt-1"></i>
+                    <div>
+                      <span class="font-bold">Modifier les paroles :</span> Tu as repéré un bug, une phrase qui sonne mal ? On corrige !
+                    </div>
+                  </li>
+                  <li class="flex items-start">
+                    <i class="fas fa-sync-alt text-blue-500 mr-3 mt-1"></i>
+                    <div>
+                      <span class="font-bold">Changer le style :</span> Tu préfères une autre ambiance musicale ? On relance la génération.
+                    </div>
+                  </li>
+                  <li class="flex items-start">
+                    <i class="fas fa-arrow-left text-purple-500 mr-3 mt-1"></i>
+                    <div>
+                      <span class="font-bold">Retour à la Phase 2 :</span> On reprend le prompt, on ajuste, et on génère de nouvelles versions.
+                    </div>
+                  </li>
+                </ul>
+                <div class="mt-4 bg-green-50 p-4 rounded-lg border-l-4 border-green-400">
+                  <p class="text-sm text-gray-700">
+                    <i class="fas fa-info-circle text-green-600 mr-2"></i>
+                    <span class="font-semibold">C'est une boucle rétroactive :</span> Tu peux revenir en arrière autant de fois que tu veux, jusqu'à obtenir LE morceau parfait.
+                  </p>
+                </div>
               </div>
             </div>
           </div>
