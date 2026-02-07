@@ -21,7 +21,7 @@ app.get('/', (c) => {
             <div class="hidden md:flex space-x-6">
               <a href="#concept" class="text-gray-700 hover:text-[#FF8C42] transition">Le Concept</a>
               <a href="#pour-qui" class="text-gray-700 hover:text-[#FF8C42] transition">Pour Qui ?</a>
-              <a href="#comment" class="text-gray-700 hover:text-[#FF8C42] transition">Comment ?</a>
+              <a href="#comment" class="text-gray-700 hover:text-[#FF8C42] transition">Fonctionnement</a>
               <a href="#pourquoi" class="text-gray-700 hover:text-[#FF8C42] transition">L'esprit</a>
               <a href="#animateur" class="text-gray-700 hover:text-[#FF8C42] transition">L'Animateur</a>
               <a href="#contact" class="btn-primary text-white px-6 py-2 rounded-full font-semibold">Contact</a>
@@ -43,7 +43,7 @@ app.get('/', (c) => {
           <div class="px-4 py-4 space-y-3">
             <a href="#concept" class="block py-2 text-gray-700 hover:text-[#FF8C42] transition border-b border-gray-100">🎨 Le Concept</a>
             <a href="#pour-qui" class="block py-2 text-gray-700 hover:text-[#FF8C42] transition border-b border-gray-100">👥 Pour Qui ?</a>
-            <a href="#comment" class="block py-2 text-gray-700 hover:text-[#FF8C42] transition border-b border-gray-100">🔄 Comment ?</a>
+            <a href="#comment" class="block py-2 text-gray-700 hover:text-[#FF8C42] transition border-b border-gray-100">⚙️ Fonctionnement</a>
             <a href="#pourquoi" class="block py-2 text-gray-700 hover:text-[#FF8C42] transition border-b border-gray-100">🧡 L'esprit</a>
             <a href="#animateur" class="block py-2 text-gray-700 hover:text-[#FF8C42] transition border-b border-gray-100">👨‍🎤 L'Animateur</a>
             <a href="#contact" class="block mt-4 text-center btn-primary text-white px-6 py-3 rounded-full font-semibold">📧 Contact</a>
